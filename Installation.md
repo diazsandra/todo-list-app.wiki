@@ -5,6 +5,8 @@ If you don't have it installed you can download it from [nodejs.org](https://nod
 ## To download
 There are two options to download the file, in both cases you have to click the "Clone or download" button on the "Code" tab.
 
+![btn download](https://raw.githubusercontent.com/diazsandra/todo-list-app/master/wiki/btn1.PNG)
+
 1) If you select the "Download ZIP" option, a zip file will be downloaded. At the end of the download you should unzip the file on your computer.
 
 2) If you want to clone the repository, you must copy the path that appears when you click the "Clone or download" button. From your terminal, go to the path where you want the project to be cloned and run the command:
