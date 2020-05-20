@@ -3,7 +3,7 @@ The test framework used is [Jasmine](https://jasmine.github.io/pages/getting_sta
 
 > Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
 
-
+![](https://raw.githubusercontent.com/diazsandra/todo-list-app/master/wiki/jasmine.png)
 
 All tests are contained in the file located in test/ControllerSpec.js. New tests can be added to this file.
 
