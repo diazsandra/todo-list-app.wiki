@@ -1,9 +1,13 @@
 ## Test framework
 The test framework used is [Jasmine](https://jasmine.github.io/pages/getting_started.html). Jasmine enables writing testing in a behavior-based development style and includes a library of assertions (expectations) and a double test library (spy).
 
-All tests are contained in the file located in test / ControllerSpec.js. New tests can be added to this file.
+> Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
 
-The tests are easily run by opening the file test / SpecRunner.html in a browser.
+
+
+All tests are contained in the file located in test/ControllerSpec.js. New tests can be added to this file.
+
+The tests are easily run by opening the file test/SpecRunner.html in a browser.
 
 ## Automatic Jasmine testing
 
