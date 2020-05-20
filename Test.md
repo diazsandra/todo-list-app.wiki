@@ -1,5 +1,5 @@
 ## Test framework
-The test framework used is [https://jasmine.github.io/pages/getting_started.html](Jasmine). Jasmine enables writing testing in a behavior-based development style and includes a library of assertions (expectations) and a double test library (spy).
+The test framework used is [Jasmine](https://jasmine.github.io/pages/getting_started.html). Jasmine enables writing testing in a behavior-based development style and includes a library of assertions (expectations) and a double test library (spy).
 
 All tests are contained in the file located in test / ControllerSpec.js. New tests can be added to this file.
 
