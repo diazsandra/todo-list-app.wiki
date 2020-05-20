@@ -10,28 +10,37 @@ The tests are easily run by opening the file test / SpecRunner.html in a browser
 It shoulds:
 
 - Show entries on start-up
+
 The array has to be empty when the application start
 
 - Show active entries
+
 Shows total count of the tasks, array can be empty or filled it with the tasks
 
 - Show completed entries
+
 When a taks is complete = false
 
 - Show the content block when todos exists
+
 Create a list of the tasks
 
 - Highlight "All" filter by default
+
 Sets 'all' as default, takes total count, even if it's empty
 
 - Toggle all todos to completed
+
 Updates all tasks as completed (model component)
 
 - Update the view
+
 Updates the status as completed (view component)
 
 - Add a new todo to the model
+
 Adds new task to the list
 
 - Remove an entry from the model
+
 Removes todo task (model component), empty array
